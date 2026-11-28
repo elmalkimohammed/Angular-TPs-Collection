@@ -1,0 +1,9 @@
+.produits {
+  display: flex;
+  gap: 1rem;
+}
+.produits app-product-card {
+    border: 1px solid rgb(98, 98, 98);
+    border-radius: 5px;
+    padding: 10px;
+}

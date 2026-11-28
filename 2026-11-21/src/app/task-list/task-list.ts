@@ -37,7 +37,7 @@ export class TaskList {
   }
 
   addTask() {
-    const t = this.addedTaskName().trim();   // ← lecture avec ()
+    const t = this.addedTaskName().trim();
     if (!t) return;
 
     const current = this.tasks();

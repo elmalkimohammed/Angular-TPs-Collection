@@ -1,0 +1,28 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.contenu {
+  display: flex;
+  flex: 1;
+}
+
+aside {
+  width: 200px;
+  padding: 1rem;
+  border-right: 1px solid #ccc;
+}
+
+main {
+  flex: 1;
+  padding: 1rem;
+}
+
+footer {
+  padding: 1rem;
+  text-align: center;
+  border-top: 1px solid #ccc;
+}
