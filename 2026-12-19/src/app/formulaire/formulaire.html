@@ -1,0 +1,12 @@
+<input
+  type="text"
+  placeholder="Email"
+  [value]="email()"
+  (input)="onEmailInput($event)"
+/>
+
+<input
+  type="nom"
+  placeholder="Nom"
+  [(ngModel)]="nom"
+/>
